@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "@fontsource/baloo-2/600.css";
+@import "@fontsource/baloo-2/700.css";
+@import "@fontsource/mukta/400.css";
+@import "@fontsource/mukta/500.css";
+@import "@fontsource/mukta/700.css";
+
+/* Steel thali, turmeric, aubergine, curry leaf, chilli. */
+@theme {
+  --color-steel: #e6ebed;
+  --color-steel-dark: #c6d0d4;
+  --color-aubergine: #3a1540;
+  --color-aubergine-soft: #6b4a71;
+  --color-turmeric: #f6b90a;
+  --color-turmeric-pale: #fdeeb8;
+  --color-leaf: #17693b;
+  --color-leaf-pale: #d8eddf;
+  --color-chilli: #b3261e;
+  --color-chilli-pale: #fbe0dc;
+  --color-paper: #fff;
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Mukta", system-ui, sans-serif;
+}
+@layer base {
+  html { background: var(--color-steel); color: var(--color-aubergine); font-family: var(--font-body); font-size: 17px; }
+  body { min-height: 100dvh; line-height: 1.5; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+  h1 { font-size: 2.1rem; }
+  h2 { font-size: 1.4rem; }
+  h3 { font-size: 1.1rem; font-weight: 600; }
+  :focus-visible { outline: 3px solid var(--color-aubergine); outline-offset: 2px; border-radius: 4px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: 0.55; }
+  a { color: inherit; }
+}
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 0.4rem 1.1rem; border-radius: 8px; font-weight: 700; text-decoration: none; }
+  .btn-main { background: var(--color-aubergine); color: #fff; }
+  .btn-main:hover:not(:disabled) { background: #50235a; }
+  .btn-hot { background: var(--color-turmeric); color: var(--color-aubergine); }
+  .btn-hot:hover:not(:disabled) { background: #ffcb35; }
+  .btn-line { border: 2px solid var(--color-aubergine); }
+  .btn-line:hover:not(:disabled) { background: var(--color-turmeric-pale); }
+  .btn-text { min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .field { width: 100%; min-height: 46px; padding: 0.45rem 0.75rem; background: #fff; border: 2px solid var(--color-steel-dark); border-radius: 8px; }
+  .field:focus { border-color: var(--color-aubergine); outline: none; }
+  .label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+  .chip { min-height: 40px; padding: 0.25rem 0.9rem; border: 2px solid var(--color-steel-dark); border-radius: 20px; background: #fff; font-weight: 500; }
+  .chip:hover { border-color: var(--color-aubergine); }
+  .chip[aria-pressed="true"] { background: var(--color-aubergine); border-color: var(--color-aubergine); color: #fff; }
+  .page { max-width: 1120px; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+  .muted { color: var(--color-aubergine-soft); }
+  /* The kitchen order slip: the one ornamental object in the product. It always holds the live order. */
+  .slip { background: var(--color-paper); padding: 1.25rem 1.25rem 2rem; --t: 9px; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--t)) 100%; font-variant-numeric: tabular-nums; }
+  .slip-rule { border-top: 2px dashed var(--color-steel-dark); margin: 0.8rem 0; }
+}
+@keyframes blink { 50% { opacity: 0.25; } }
+.typing span { animation: blink 1.1s infinite; }
+.typing span:nth-child(2) { animation-delay: 0.18s; }
+.typing span:nth-child(3) { animation-delay: 0.36s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

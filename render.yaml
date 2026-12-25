@@ -1,0 +1,18 @@
+# Render Blueprint: one web service for the site, the API and /mcp. The database is on Neon (see docs/DEPLOYMENT.md).
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: node
+    plan: starter # "free" also works, but it sleeps after 15 minutes and takes about a minute to wake
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/ping
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: NODE_ENV, value: production }
+      - { key: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD, value: "1" }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: DATABASE_URL, sync: false }
+      - { key: AI_PROVIDER, value: gemini }
+      - { key: AI_API_KEY, sync: false }

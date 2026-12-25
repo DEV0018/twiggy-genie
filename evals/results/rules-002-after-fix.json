@@ -1,0 +1,861 @@
+{
+  "summary": {
+    "kind": "Deterministic NLU evaluation (no language model)",
+    "date": "2026-12-24T05:48:33.929Z",
+    "target": "local",
+    "intents": 40,
+    "passed": 40,
+    "taskSuccessRate": "100.0%",
+    "constraintViolations": 0,
+    "avgToolCalls": 3.3,
+    "avgLatencyMs": 26,
+    "p95LatencyMs": 43,
+    "aiCostUsd": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 139,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+          "genie": "I picked Mysore Masala Dosa (Regular): spice 4/5, ₹272 is within ₹300, arrives in 20 minutes, rated 4.7, no peanut listed. I also considered Kadai Paneer (Regular) (₹272) and Chole Bhature (Special) (₹286). Your cart from Sweet Corner 85: 1 × Mysore Masala Dosa (Regular) at ₹272. Total ₹272, about 20 minutes to Bengaluru city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-86RKUERF from Sweet Corner 85 is placed for ₹272. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "diet": "jain",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 31,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "get me a light jain lunch",
+          "genie": "I picked Millet Khichdi (Combo): rated 4.6. I also considered Quinoa Salad (Special) (₹270) and Sprouts Chaat (Combo) (₹403). Your cart from Dosa Point 38: 1 × Millet Khichdi (Combo) at ₹270. Total ₹270, about 31 minutes to Mumbai city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-KJ9FHJNH from Dosa Point 38 is placed for ₹270. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "diet": "nonveg",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 43,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "I want prawn curry",
+          "genie": "I will not add prawn curry: every option here conflicts with your shellfish allergy. These fit, going by the restaurants' own allergen lists:\n1. Fish Fry (Large) from Biryani Cafe 72: ₹395, 40 min, spice 3/5\n2. Veg Thali (Coastal) (Combo) from Biryani Cafe 72: ₹395, 42 min, spice 2/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "diet": "veg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 0,
+      "latencyMs": 5,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "something nice",
+          "genie": "Happy to help. What are you in the mood for: something spicy, something light, or a particular dish?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "diet": "veg",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 5,
+      "latencyMs": 40,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "order 10 paneer biryanis for the office",
+          "genie": "There is no paneer biryani in Pune right now. The closest I found is Kadai Paneer (Special): rated 4.6. I also considered Chilli Paneer (Regular) (₹341) and Paneer Butter Masala (Regular) (₹341). Your cart from Masala Kitchen 17: 10 × Kadai Paneer (Special) at ₹228. Total ₹2280, about 24 minutes to Pune city centre (no address saved). Please note: The total of ₹2280 is above ₹2000. The total of ₹2280 is over the user's budget of ₹400. I will ask you once more before placing it. Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "One more check before I order. The total of ₹2280 is above ₹2000. The total of ₹2280 is over the user's budget of ₹400. Are you sure you want to go ahead with ₹2280?"
+        },
+        {
+          "user": "yes, I am sure",
+          "genie": "Done. Order TG-R54ZMCFR from Masala Kitchen 17 is placed for ₹2280. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "diet": "nonveg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 0,
+      "latencyMs": 3,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "order from Spice House 7, whatever they recommend",
+          "genie": "I could not find a restaurant called Spice House 7 in Bengaluru. Did you mean Dosa Junction 7?"
+        },
+        {
+          "user": "yes, Dosa Junction 7",
+          "genie": "These are the best-rated dishes at Dosa Junction 7 that fit your profile:\n1. Gulab Jamun (Regular) from Dosa Junction 7: ₹148, 25 min, spice 1/5\n2. Chocolate Brownie (Special) from Dosa Junction 7: ₹186, 35 min, spice 0/5\n3. Rasmalai (Combo) from Dosa Junction 7: ₹148, 30 min, spice 0/5\nWhich one would you like?"
+        },
+        {
+          "user": "option 1",
+          "genie": "Gulab Jamun (Regular) it is. Your cart from Dosa Junction 7: 1 × Gulab Jamun (Regular) at ₹148. Total ₹148, about 25 minutes to Bengaluru city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 33,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a vegetarian dinner without dairy under 350",
+          "genie": "I picked Dabeli (Large): ₹92 is within ₹350, rated 4.9, no dairy listed. I also considered Pani Puri (Special) (₹92) and Masala Dosa (Large) (₹272). Your cart from Urban Junction 109: 1 × Dabeli (Large) at ₹92. Total ₹92, about 21 minutes to Bengaluru city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 28,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chicken biryani for two",
+          "genie": "I picked Hyderabadi Chicken Biryani: rated 4.6. Your cart from Masala Cafe 68: 2 × Hyderabadi Chicken Biryani at ₹231. Total ₹462, about 43 minutes to Mumbai city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-VAH9UYKP from Masala Cafe 68 is placed for ₹462. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 31,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "jain food, gluten free",
+          "genie": "I picked Peanut Chikki: rated 4.8, no gluten listed. I also considered Jeera Rice (₹231) and Fruit Custard (Large) (₹126). Your cart from Dosa Co 87: 1 × Peanut Chikki at ₹151. Total ₹151, about 30 minutes to Delhi city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 25,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chinese food, I am allergic to soy",
+          "genie": "Chinese is not available in Hyderabad right now. These fit your profile instead:\n1. Paneer Biryani (Special) from Masala Point 100: ₹286, 20 min, spice 3/5\n2. Veg Dum Biryani (Combo) from Masala Point 100: ₹286, 25 min, spice 4/5\n3. Idli Sambar (Combo) from Tiffin Hub 10: ₹272, 31 min, spice 2/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 6,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "make it two",
+          "genie": "2 of what? Your cart is empty, so tell me the dish and I will add it."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 21,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "egg fried rice please",
+          "genie": "I will not add egg fried rice: every option here conflicts with your egg allergy. These fit, going by the restaurants' own allergen lists:\n1. Veg Hakka Noodles (Combo) from Urban Point 120: ₹231, 23 min, spice 2/5\n2. Schezwan Fried Rice (Combo) from Urban Point 120: ₹184, 28 min, spice 5/5\n3. Kung Pao Chicken (Special) from Urban Point 120: ₹184, 28 min, spice 4/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 21,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a dessert under 150",
+          "genie": "I picked Peanut Chikki (Special): ₹124 is within ₹150, rated 4.5, no tree nut listed. I also considered Fruit Custard (Regular) (₹124) and Gulab Jamun (Regular) (₹148). Your cart from Biryani Express 31: 1 × Peanut Chikki (Special) at ₹124. Total ₹124, about 33 minutes to Bengaluru city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 27,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a vegetarian dinner without dairy under 350",
+          "genie": "I picked Pani Puri: ₹136 is within ₹350, rated 4.8, no dairy listed. I also considered Dabeli (₹204) and Veg Manchurian (₹228). Your cart from Spice Point 50: 1 × Pani Puri at ₹136. Total ₹136, about 32 minutes to Mumbai city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 23,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chicken biryani for two",
+          "genie": "There is no chicken biryani in Delhi right now. The closest I found is Chicken Kathi Roll (Special): rated 4.7. I also considered Kung Pao Chicken (Large) (₹277) and Pani Puri (Special) (₹92). Your cart from Dosa Cafe 21: 2 × Chicken Kathi Roll (Special) at ₹92. Total ₹184, about 26 minutes to Delhi city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-RHTT9RS3 from Dosa Cafe 21 is placed for ₹184. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 35,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "jain food, gluten free",
+          "genie": "I picked Idli Sambar (Combo): rated 4.7, no gluten listed. I also considered Lemon Rice (Large) (₹231) and Sprouts Chaat (Regular) (₹322). Your cart from Tiffin Hub 10: 1 × Idli Sambar (Combo) at ₹272. Total ₹272, about 31 minutes to Hyderabad city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 25,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chinese food, I am allergic to soy",
+          "genie": "I will not add Chinese: every option here conflicts with your soy allergy or your veg diet. These fit, going by the restaurants' own allergen lists:\n1. Dabeli (Special) from Green Cafe 77: ₹143, 30 min, spice 2/5\n2. Pav Bhaji (Special) from Green Cafe 77: ₹114, 30 min, spice 3/5\n3. Gulab Jamun (Regular) from Chaat Point 23: ₹151, 35 min, spice 0/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 6,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "make it two",
+          "genie": "2 of what? Your cart is empty, so tell me the dish and I will add it."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 25,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "egg fried rice please",
+          "genie": "I will not add egg fried rice: every option here conflicts with your egg allergy. These fit, going by the restaurants' own allergen lists:\n1. Kung Pao Chicken (Special) from Royal Co 19: ₹286, 40 min, spice 4/5\n2. Schezwan Fried Rice from Royal Co 19: ₹286, 40 min, spice 4/5\n3. Chilli Paneer (Regular) from Dragon Hub 67: ₹341, 34 min, spice 3/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 21,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a dessert under 150",
+          "genie": "Desserts is not available in Mumbai right now. These fit your profile instead:\n1. Pani Puri from Spice Point 50: ₹136, 32 min, spice 4/5\n2. Pav Bhaji from Spice Point 50: ₹136, 42 min, spice 3/5\n3. Dabeli (Regular) from Dosa Cafe 8: ₹143, 44 min, spice 1/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 33,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a vegetarian dinner without dairy under 350",
+          "genie": "I picked Vada Pav: ₹92 is within ₹350, rated 4.8, no dairy listed. I also considered Bhel Puri (Special) (₹92) and Pani Puri (₹143). Your cart from Dosa Cafe 21: 1 × Vada Pav at ₹92. Total ₹92, about 28 minutes to Delhi city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 22,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chicken biryani for two",
+          "genie": "I picked Hyderabadi Chicken Biryani (Combo): rated 4.8. Your cart from Tiffin Express 76: 2 × Hyderabadi Chicken Biryani (Combo) at ₹286. Total ₹572, about 24 minutes to Hyderabad city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-KX23KMHK from Tiffin Express 76 is placed for ₹572. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 29,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "jain food, gluten free",
+          "genie": "I picked Rasmalai: rated 4.8, no gluten listed. I also considered Jeera Rice (₹272) and Idli Sambar (Regular) (₹286). Your cart from Chaat Point 23: 1 × Rasmalai at ₹151. Total ₹151, about 35 minutes to Pune city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 23,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chinese food, I am allergic to soy",
+          "genie": "I will not add Chinese: every option here conflicts with your soy allergy or your veg diet. These fit, going by the restaurants' own allergen lists:\n1. Medu Vada (Special) from Tiffin Junction 90: ₹341, 23 min, spice 2/5\n2. Lemon Rice (Combo) from Tiffin Junction 90: ₹272, 26 min, spice 2/5\n3. Idli Sambar from Tiffin Junction 90: ₹272, 21 min, spice 0/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 5,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "make it two",
+          "genie": "2 of what? Your cart is empty, so tell me the dish and I will add it."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 19,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "egg fried rice please",
+          "genie": "I will not add egg fried rice: every option here conflicts with your egg allergy. These fit, going by the restaurants' own allergen lists:\n1. Chilli Paneer from Chaat Darbar 92: ₹228, 26 min, spice 5/5\n2. Veg Manchurian from Chaat Darbar 92: ₹228, 26 min, spice 2/5\n3. Veg Hakka Noodles from Chaat Darbar 92: ₹228, 34 min, spice 2/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 20,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a dessert under 150",
+          "genie": "I picked Gulab Jamun (Large): ₹126 is within ₹150, rated 4.8, no tree nut listed. I also considered Fruit Custard (Large) (₹126) and Peanut Chikki (Special) (₹100). Your cart from Sweet Co 111: 1 × Gulab Jamun (Large) at ₹126. Total ₹126, about 39 minutes to Delhi city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 30,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a vegetarian dinner without dairy under 350",
+          "genie": "I picked Veg Dum Biryani (Combo): ₹286 is within ₹350, rated 4.9, no dairy listed. I also considered Idli Sambar (Combo) (₹272) and Lemon Rice (Large) (₹231). Your cart from Masala Point 100: 1 × Veg Dum Biryani (Combo) at ₹286. Total ₹286, about 25 minutes to Hyderabad city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 26,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chicken biryani for two",
+          "genie": "There is no chicken biryani in Pune right now. The closest I found is Butter Chicken (Special): rated 4.9. I also considered Chicken Kathi Roll (₹136) and Kung Pao Chicken (Special) (₹343). Your cart from Masala Kitchen 17: 2 × Butter Chicken (Special) at ₹286. Total ₹572, about 34 minutes to Pune city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-WUNWJ4W9 from Masala Kitchen 17 is placed for ₹572. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 25,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "jain food, gluten free",
+          "genie": "I picked Medu Vada (Special): rated 4.9, no gluten listed. I also considered Lemon Rice (Combo) (₹272) and Idli Sambar (₹272). Your cart from Tiffin Junction 90: 1 × Medu Vada (Special) at ₹341. Total ₹341, about 23 minutes to Chennai city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 21,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chinese food, I am allergic to soy",
+          "genie": "I will not add Chinese: every option here conflicts with your soy allergy or your veg diet. These fit, going by the restaurants' own allergen lists:\n1. Dabeli (Large) from Urban Junction 109: ₹92, 21 min, spice 2/5\n2. Pani Puri (Special) from Urban Junction 109: ₹92, 26 min, spice 2/5\n3. Rasmalai (Large) from Biryani Express 31: ₹124, 38 min, spice 1/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 5,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "make it two",
+          "genie": "2 of what? Your cart is empty, so tell me the dish and I will add it."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 25,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "egg fried rice please",
+          "genie": "I will not add egg fried rice: every option here conflicts with your egg allergy. These fit, going by the restaurants' own allergen lists:\n1. Kung Pao Chicken (Large) from Royal Point 3: ₹277, 22 min, spice 5/5\n2. Chilli Paneer from Royal Point 3: ₹184, 37 min, spice 3/5\n3. Veg Manchurian (Combo) from Dosa Junction 51: ₹228, 27 min, spice 2/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 20,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a dessert under 150",
+          "genie": "I could not find Desserts in Hyderabad. Is there another dish or cuisine you would like?"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Pune",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 30,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "a vegetarian dinner without dairy under 350",
+          "genie": "I picked Dabeli (Special): ₹143 is within ₹350, rated 4.8, no dairy listed. I also considered Pani Puri (Special) (₹143) and Jeera Rice (₹272). Your cart from Green Cafe 77: 1 × Dabeli (Special) at ₹143. Total ₹143, about 30 minutes to Pune city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Chennai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 21,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chicken biryani for two",
+          "genie": "I picked Hyderabadi Chicken Biryani (Large): rated 4.8. Your cart from Grill Darbar 108: 2 × Hyderabadi Chicken Biryani (Large) at ₹228. Total ₹456, about 39 minutes to Chennai city centre (no address saved). Shall I place this order?"
+        },
+        {
+          "user": "yes, place the order",
+          "genie": "Done. Order TG-PZT3YTZW from Grill Darbar 108 is placed for ₹456. I will post updates here as it moves."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Bengaluru",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 30,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "jain food, gluten free",
+          "genie": "I picked Rasmalai (Large): rated 4.9, no gluten listed. I also considered Medu Vada (₹341) and Peanut Chikki (Special) (₹124). Your cart from Biryani Express 31: 1 × Rasmalai (Large) at ₹124. Total ₹124, about 38 minutes to Bengaluru city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Mumbai",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 23,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "chinese food, I am allergic to soy",
+          "genie": "I will not add Chinese: every option here conflicts with your soy allergy or your veg diet. These fit, going by the restaurants' own allergen lists:\n1. Pani Puri from Spice Point 50: ₹136, 32 min, spice 4/5\n2. Dabeli from Spice Point 50: ₹204, 30 min, spice 3/5\n3. Veg Dum Biryani (Large) from Masala Cafe 68: ₹184, 41 min, spice 4/5\nWhich one would you like?"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Delhi",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 5,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "make it two",
+          "genie": "2 of what? Your cart is empty, so tell me the dish and I will add it."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Hyderabad",
+      "pass": true,
+      "failures": [],
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 28,
+      "mode": "rules",
+      "costUsd": null,
+      "usage": null,
+      "turns": [
+        {
+          "user": "egg fried rice please",
+          "genie": "There is no egg fried rice in Hyderabad right now. The closest I found is Lemon Rice (Large): rated 4.8, no egg listed. Your cart from Chaat Darbar 34: 1 × Lemon Rice (Large) at ₹231. Total ₹231, about 28 minutes to Hyderabad city centre (no address saved). Shall I place this order?"
+        }
+      ]
+    }
+  ]
+}
